@@ -1,0 +1,577 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* StormWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000001 /* StormWatchApp.swift */; };
+		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000002 /* ContentView.swift */; };
+		AA000003 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000003 /* DashboardView.swift */; };
+		AA000004 /* GraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000004 /* GraphView.swift */; };
+		AA000005 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000005 /* SettingsView.swift */; };
+		AA000006 /* PressureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000006 /* PressureManager.swift */; };
+		AA000007 /* ComplicationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000007 /* ComplicationController.swift */; };
+		AA000008 /* PressureManager+Complication.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000010 /* PressureManager+Complication.swift */; };
+		AA000009 /* SharedDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000011 /* SharedDefaults.swift */; };
+		AA000010 /* ExtensionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000012 /* ExtensionDelegate.swift */; };
+		EMBED0001 /* StormWatch WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = PROD0002 /* StormWatch WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		IOS000001 /* iOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = IFA000001 /* iOSApp.swift */; };
+		IOS000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = IFA000002 /* ContentView.swift */; };
+		IOS000003 /* StormWatch WatchKit App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = PROD0001 /* StormWatch WatchKit App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		IOS000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = IFA000004 /* Assets.xcassets */; };
+		WKB000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = WKA000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DEPPROXY0001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PROJECT /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TGT_EXT;
+			remoteInfo = "StormWatch WatchKit Extension";
+		};
+		DEPPROXY_IOS /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PROJECT /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TGT_APP;
+			remoteInfo = "StormWatch WatchKit App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BP_EMBED_EXT /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EMBED0001 /* StormWatch WatchKit Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_EMBED_WATCH /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				IOS000003 /* StormWatch WatchKit App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		FA000001 /* StormWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormWatchApp.swift; sourceTree = "<group>"; };
+		FA000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FA000003 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		FA000004 /* GraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphView.swift; sourceTree = "<group>"; };
+		FA000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FA000006 /* PressureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureManager.swift; sourceTree = "<group>"; };
+		FA000007 /* ComplicationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplicationController.swift; sourceTree = "<group>"; };
+		FA000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FA000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FA000010 /* PressureManager+Complication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PressureManager+Complication.swift"; sourceTree = "<group>"; };
+		FA000011 /* SharedDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedDefaults.swift; sourceTree = "<group>"; };
+		FA000012 /* ExtensionDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionDelegate.swift; sourceTree = "<group>"; };
+		IFA000001 /* iOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSApp.swift; sourceTree = "<group>"; };
+		IFA000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		IFA000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		IFA000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		PROD0001 /* StormWatch WatchKit App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "StormWatch WatchKit App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		PROD0002 /* StormWatch WatchKit Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "StormWatch WatchKit Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		PROD0003 /* StormWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StormWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		WKA000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BP_FW_APP /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_FW_EXT /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_FW_IOS /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GRP_APP /* StormWatch WatchKit App */ = {
+			isa = PBXGroup;
+			children = (
+				FA000009 /* Info.plist */,
+				WKA000001 /* Assets.xcassets */,
+			);
+			path = "StormWatch WatchKit App";
+			sourceTree = "<group>";
+		};
+		GRP_EXT /* StormWatch WatchKit Extension */ = {
+			isa = PBXGroup;
+			children = (
+				FA000001 /* StormWatchApp.swift */,
+				FA000006 /* PressureManager.swift */,
+				FA000010 /* PressureManager+Complication.swift */,
+				FA000011 /* SharedDefaults.swift */,
+				FA000012 /* ExtensionDelegate.swift */,
+				FA000002 /* ContentView.swift */,
+				FA000003 /* DashboardView.swift */,
+				FA000004 /* GraphView.swift */,
+				FA000005 /* SettingsView.swift */,
+				FA000007 /* ComplicationController.swift */,
+				FA000008 /* Info.plist */,
+			);
+			path = "StormWatch WatchKit Extension";
+			sourceTree = "<group>";
+		};
+		GRP_IOS /* StormWatch iOS App */ = {
+			isa = PBXGroup;
+			children = (
+				IFA000001 /* iOSApp.swift */,
+				IFA000002 /* ContentView.swift */,
+				IFA000003 /* Info.plist */,
+				IFA000004 /* Assets.xcassets */,
+			);
+			path = "StormWatch iOS App";
+			sourceTree = "<group>";
+		};
+		GRP_PROD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD0003 /* StormWatch.app */,
+				PROD0001 /* StormWatch WatchKit App.app */,
+				PROD0002 /* StormWatch WatchKit Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GRP_ROOT = {
+			isa = PBXGroup;
+			children = (
+				GRP_IOS /* StormWatch iOS App */,
+				GRP_APP /* StormWatch WatchKit App */,
+				GRP_EXT /* StormWatch WatchKit Extension */,
+				GRP_PROD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TGT_APP /* StormWatch WatchKit App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCLAPP /* Build configuration list for PBXNativeTarget "StormWatch WatchKit App" */;
+			buildPhases = (
+				BP_SRC_APP /* Sources */,
+				BP_FW_APP /* Frameworks */,
+				BP_RES_APP /* Resources */,
+				BP_EMBED_EXT /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DEP0001 /* PBXTargetDependency */,
+			);
+			name = "StormWatch WatchKit App";
+			productName = "StormWatch WatchKit App";
+			productReference = PROD0001 /* StormWatch WatchKit App.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		TGT_EXT /* StormWatch WatchKit Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCLEXT /* Build configuration list for PBXNativeTarget "StormWatch WatchKit Extension" */;
+			buildPhases = (
+				BP_SRC_EXT /* Sources */,
+				BP_FW_EXT /* Frameworks */,
+				BP_RES_EXT /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "StormWatch WatchKit Extension";
+			productName = "StormWatch WatchKit Extension";
+			productReference = PROD0002 /* StormWatch WatchKit Extension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+		TGT_IOS /* StormWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL_IOS /* Build configuration list for PBXNativeTarget "StormWatch" */;
+			buildPhases = (
+				BP_SRC_IOS /* Sources */,
+				BP_FW_IOS /* Frameworks */,
+				BP_RES_IOS /* Resources */,
+				BP_EMBED_WATCH /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DEP_IOS_WATCH /* PBXTargetDependency */,
+			);
+			name = StormWatch;
+			productName = StormWatch;
+			productReference = PROD0003 /* StormWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJECT /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					TGT_APP = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					TGT_EXT = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					TGT_IOS = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = BCLPROJ /* Build configuration list for PBXProject "StormWatch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GRP_ROOT;
+			productRefGroup = GRP_PROD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TGT_IOS /* StormWatch */,
+				TGT_APP /* StormWatch WatchKit App */,
+				TGT_EXT /* StormWatch WatchKit Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BP_RES_APP /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				WKB000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_RES_EXT /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_RES_IOS /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				IOS000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BP_SRC_APP /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_SRC_EXT /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* StormWatchApp.swift in Sources */,
+				AA000002 /* ContentView.swift in Sources */,
+				AA000003 /* DashboardView.swift in Sources */,
+				AA000004 /* GraphView.swift in Sources */,
+				AA000005 /* SettingsView.swift in Sources */,
+				AA000006 /* PressureManager.swift in Sources */,
+				AA000007 /* ComplicationController.swift in Sources */,
+				AA000008 /* PressureManager+Complication.swift in Sources */,
+				AA000009 /* SharedDefaults.swift in Sources */,
+				AA000010 /* ExtensionDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP_SRC_IOS /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				IOS000001 /* iOSApp.swift in Sources */,
+				IOS000002 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DEP0001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = TGT_EXT /* StormWatch WatchKit Extension */;
+			targetProxy = DEPPROXY0001 /* PBXContainerItemProxy */;
+		};
+		DEP_IOS_WATCH /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = TGT_APP /* StormWatch WatchKit App */;
+			targetProxy = DEPPROXY_IOS /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CFG_APP_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch WatchKit App/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_APP_EXTENSION_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp.watchkitextension";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		CFG_APP_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch WatchKit App/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_APP_EXTENSION_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp.watchkitextension";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		CFG_EXT_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch WatchKit Extension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		CFG_EXT_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch WatchKit Extension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		CFG_IOS_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch iOS App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFG_IOS_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FJERT37NLJ;
+				INFOPLIST_FILE = "StormWatch iOS App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hatton-edge.stormwatch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CFG_PROJ_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFG_PROJ_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCLAPP /* Build configuration list for PBXNativeTarget "StormWatch WatchKit App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG_APP_DEBUG /* Debug */,
+				CFG_APP_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCLEXT /* Build configuration list for PBXNativeTarget "StormWatch WatchKit Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG_EXT_DEBUG /* Debug */,
+				CFG_EXT_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCLPROJ /* Build configuration list for PBXProject "StormWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG_PROJ_DEBUG /* Debug */,
+				CFG_PROJ_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL_IOS /* Build configuration list for PBXNativeTarget "StormWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG_IOS_DEBUG /* Debug */,
+				CFG_IOS_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJECT /* Project object */;
+}
